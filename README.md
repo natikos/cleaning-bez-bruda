@@ -4,6 +4,7 @@ Website for Bez bruda, a cleaning company in Lviv: a succinct one-page site (her
 
 ## Requirements
 
+- [Node.js](https://nodejs.org) 22.23.4 or later (`.nvmrc` selects 24)
 - [Bun](https://bun.sh) (the repo ships a `bun.lock`)
 
 ## Getting started
