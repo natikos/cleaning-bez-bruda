@@ -2,6 +2,9 @@
   "name": "cleaning-bez-bruda",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": "^22.23.4 || ^24.16.0 || >=26.3.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -14,22 +17,23 @@
     "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "3.7.7",
     "@fontsource-variable/manrope": "^5.3.0",
     "@fontsource-variable/unbounded": "^5.3.0",
-    "astro": "^7.3.8"
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "0.9.12",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.12.0",
+    "@types/node": "^22",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-astro": "^3.2.1",
+    "eslint-plugin-astro": "^3.2.3",
     "globals": "^17.13.0",
     "prettier": "^3.9.10",
     "prettier-plugin-astro": "^1.1.1",
     "typescript": "^6",
-    "typescript-eslint": "^8.71.2",
-    "wrangler": "^4.151.0"
+    "typescript-eslint": "^8.74.0",
+    "wrangler": "^4.171.0"
   }
 }
