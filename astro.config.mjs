@@ -5,7 +5,7 @@ import { defaultLocale, locales } from './src/i18n/config.ts';
 export default defineConfig({
   // Production URL: used for canonical links, hreflang, Open Graph, sitemap and robots.txt.
   // Override with SITE_URL for staging/demo deploys.
-  site: process.env.SITE_URL || 'https://bezbruda.com.ua',
+  site: process.env.SITE_URL || 'https://bezbruda.com',
   trailingSlash: 'ignore',
   i18n: {
     defaultLocale,
